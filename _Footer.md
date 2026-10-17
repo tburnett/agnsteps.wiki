@@ -4,4 +4,4 @@ In t.ipynb, cell 9 runs 100 Bayesian-block simulations for select bin widths. Th
 
 Cell 10 compares the sweep averages with a 30-day-bin baseline, displaying the summary metrics and cell counts in tables and side-by-side plots. 
 <img width="1384" height="921" alt="image" src="https://github.com/user-attachments/assets/729af502-923c-402b-a1ca-8f5e516d8331" />
-Related context: [[Monte_Carlo_monthly.ipynb]] and [[discovery.ipynb]].
+Related context: Monte_Carlo_monthly.ipynb and discovery.ipynb.
